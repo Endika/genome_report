@@ -72,6 +72,19 @@ def test_render_writes_the_template_to_the_output_file(
     assert '<html lang="es">' in (tmp_path / "mine.html").read_text(encoding="utf-8")
 
 
+def test_render_escapes_html_coming_from_the_data(tmp_path, monkeypatch, genome_report):
+    monkeypatch.chdir(tmp_path)
+    genome_report.conf = {"output_name": "mine"}
+
+    genome_report.render(
+        {"result": {}, "labels": {"heading": "<script>x()</script>"}, "lang": "es"}
+    )
+
+    html = (tmp_path / "mine.html").read_text(encoding="utf-8")
+    assert "<script>x()</script>" not in html
+    assert "&lt;script&gt;x()&lt;/script&gt;" in html
+
+
 @pytest.mark.parametrize(
     "genotype, expected",
     [

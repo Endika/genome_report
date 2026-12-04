@@ -3,60 +3,60 @@ rs429358:
     - Riesgo normal de padecer Alzheimer.
     - true
   CT:
-    - Tienes un riesgo elevado de padecer Alzheimer. Si tienes problemas de coraz&oacute;n el riesgo aumenta.
+    - Tienes un riesgo elevado de padecer Alzheimer. Si tienes problemas de corazón el riesgo aumenta.
     - false
   CC:
     - Tienes riesgo de padecer Alzheimer.
     - false
 rs7412:
   CC:
-    - Seguir un tratamiento con olanzapina, te provocar&aacute; un aumento de peso.
+    - Seguir un tratamiento con olanzapina, te provocará un aumento de peso.
     - false
   CT:
-    - Seguir un tratamiento con olanzapina, te provocar&aacute; un aumento de peso.
+    - Seguir un tratamiento con olanzapina, te provocará un aumento de peso.
     - false
   CC:
-    - Reacci&oacute;n normal al seguir un tratamiento con olanzapina.
+    - Reacción normal al seguir un tratamiento con olanzapina.
     - null
 rs1045485:
   CC:
-    - Riesgo bajo de padecer c&aacute;ncer de mama.
+    - Riesgo bajo de padecer cáncer de mama.
     - true
   CG:
-    - Riesgo muy bajo de padecer c&aacute;ncer de mama.
+    - Riesgo muy bajo de padecer cáncer de mama.
     - true
   GG:
-    - Riesgo normal de padecer c&aacute;ncer de mama.
+    - Riesgo normal de padecer cáncer de mama.
     - true
 rs1815739:
   CC:
-    - Gen&eacute;tica muscular la mejor, posible deportista profesional.
+    - Genética muscular la mejor, posible deportista profesional.
     - true
   CT:
-    - Gen&eacute;tica muscular mixta, posible velocista.
+    - Genética muscular mixta, posible velocista.
     - true
   TT:
-    - Alteraci&oacute;n del rendimiento muscular, posible corredor.
+    - Alteración del rendimiento muscular, posible corredor.
     - null
 rs53576:
   AA:
-    - Falta de empat&iacute;a?
+    - Falta de empatía?
     - false
   AG:
-    - Falta de empat&iacute;a?
+    - Falta de empatía?
     - false
   GG:
-    - Optimista y emp&aacute;tico, maneja bien el estr&eacute;s.
+    - Optimista y empático, maneja bien el estrés.
     - true
 rs6152:
   AA:
     - Ese pelazo que tienes, lo vas a conservar por mucho tiempo.
     - true
   AG:
-    - Riesgo alto de padecer calvicie, no te preocupes es la moda de hoy en d&iacute;a.
+    - Riesgo alto de padecer calvicie, no te preocupes es la moda de hoy en día.
     - null
   GG:
-    - Riesgo de ser calvo, buena suerte, puede que no sea as&iacute;.
+    - Riesgo de ser calvo, buena suerte, puede que no sea así.
     - null
 rs333:
   --:
@@ -74,23 +74,23 @@ rs9264942:
     - null
 rs2572886:
   AA:
-    - Riesgo muy alto de infecci&oacute;n del virus VIH.
+    - Riesgo muy alto de infección del virus VIH.
     - false
   AG:
-    - Riesgo alto de infecci&oacute;n del virus VIH.
+    - Riesgo alto de infección del virus VIH.
     - false
   GG:
-    - Riesgo normal de infecci&oacute;n del virus VIH.
+    - Riesgo normal de infección del virus VIH.
     - true
 rs1800497:
   CC:
-    - Cantidad normal de receptores de dopamina, baja obesidad debido a la mayor respuesta del placer de los alimentos. Muy bajo riesgo de alcoholismo y de adicci&oacute;n al tabaquismo. Si eres alcoholico o fumador, trabaja que lo conseguir&aacute;s dejar.
+    - Cantidad normal de receptores de dopamina, baja obesidad debido a la mayor respuesta del placer de los alimentos. Muy bajo riesgo de alcoholismo y de adicción al tabaquismo. Si eres alcoholico o fumador, trabaja que lo conseguirás dejar.
     - true
   CT:
-    - Incremento de obesidad debido a la disminui&oacute;n de la respuesta al placer de los alimentos. Riesgo de alcoholismo y de adicci&oacute;n al tabaquismo.
+    - Incremento de obesidad debido a la disminuión de la respuesta al placer de los alimentos. Riesgo de alcoholismo y de adicción al tabaquismo.
     - false
   TT:
-    - Incremento de obesidad debido a la disminui&oacute;n de la respuesta al placer de los alimentos. Mayor riesgo de alcoholismo y de adicci&oacute;n al tabaquismo.
+    - Incremento de obesidad debido a la disminuión de la respuesta al placer de los alimentos. Mayor riesgo de alcoholismo y de adicción al tabaquismo.
     - false
 rs1805007:
   CC:
@@ -100,7 +100,7 @@ rs1805007:
     - Eres portador de una variante al pelo rojo, por lo tanto mayor riesgo de melanoma
     - false
   TT:
-    - Eres pelirojo, riesgo muy alto de melanoma y de respuesta a los anest&eacute;sicos.
+    - Eres pelirojo, riesgo muy alto de melanoma y de respuesta a los anestésicos.
     - false
 rs9939609:
   AA:
@@ -114,13 +114,13 @@ rs9939609:
     - true
 rs662799:
   AA:
-    - No hay riesgo de ataque card&iacute;aco.
+    - No hay riesgo de ataque cardíaco.
     - true
   AG:
-    - Alto riesgo de ataque card&iacute;aco, cuida la dieta y no comas grasas.
+    - Alto riesgo de ataque cardíaco, cuida la dieta y no comas grasas.
     - false
   GG:
-    - Muy alto riesgo de ataque card&iacute;aco, cuida mucho tu dieta no comas grasas.
+    - Muy alto riesgo de ataque cardíaco, cuida mucho tu dieta no comas grasas.
     - false
 rs7495174:
   AA:
@@ -147,7 +147,7 @@ rs7903146:
     - Riesgo bajo de padecer diabetes de tipo 2
     - true
   CT:
-    - Riesgo alto de padecer diabetes tipo 2 y probablemente c&aacute;ncer de colon.
+    - Riesgo alto de padecer diabetes tipo 2 y probablemente cáncer de colon.
     - false
   TT:
     - Riesgo muy alto de padecer diabetes de tipo 2.
@@ -160,37 +160,37 @@ rs12255372:
     - Riesgo alto de padecer diabetes de tipo 2.
     - false
   TT:
-    - Muy alto riesgo de padecer diabetes de tipo 2 y posiblemente c&aacute;ncer de mama y c&aacute;ncer de pr&oacute;stata agresivo.
+    - Muy alto riesgo de padecer diabetes de tipo 2 y posiblemente cáncer de mama y cáncer de próstata agresivo.
     - false
 rs1799971:
   AA:
-    - No eres alcoh&oacute;lico, tus antojos de alcohol estan en la media.
+    - No eres alcohólico, tus antojos de alcohol estan en la media.
     - true
   AG:
-    - Antojos de alcohol fuertes, posible alcoh&oacute;lico.
+    - Antojos de alcohol fuertes, posible alcohólico.
     - false
   GG:
-    - Tus antojos de alcohol son muy fuertes, posible alcoh&oacute;lico.
+    - Tus antojos de alcohol son muy fuertes, posible alcohólico.
     - false
 rs17822931:
   CC:
-    - Cera de o&iacute;do humeda, olor corporal normal, sudoroso normal
+    - Cera de oído humeda, olor corporal normal, sudoroso normal
     - null
   CT:
-    - Cera de o&iacute;do humeda, buen olor corporal.
+    - Cera de oído humeda, buen olor corporal.
     - true
   TT:
-    - Cera de o&iacute;do seca, no hay olor corporal, probablemente ascendencia asi&aacute;tica, no eres sudoroso.
+    - Cera de oído seca, no hay olor corporal, probablemente ascendencia asiática, no eres sudoroso.
     - true
 rs4680:
   AA:
-    - Nivel Guerrero, ventaja en tareas de memor&iacute;a y atenci&oacute;n. Mayo nivel de dopamina.
+    - Nivel Guerrero, ventaja en tareas de memoría y atención. Mayo nivel de dopamina.
     - true
   AG:
     - Normal, niveles normales de dopamina.
     - null
   GG:
-    - Nivel Guerrero, mayor umbral del dolor, mucha resistencia al estr&eacute;s, modestamente nivel cognitivo reducido.
+    - Nivel Guerrero, mayor umbral del dolor, mucha resistencia al estrés, modestamente nivel cognitivo reducido.
     - true
 rs1333049:
   CC:
@@ -204,33 +204,33 @@ rs1333049:
     - true
 rs1801133:
   CC:
-    - Común, niveles normales de homociste&iacute;na.
+    - Común, niveles normales de homocisteína.
     - true
   CT:
-    - Riesgo, nivel de procesamiento del acido f&oacute;lico menor. Este aelo esta relacionado a multiples posibles trastornos (autismo, c&aacute;ncer g&aacute;strico, de pulm&oacute;n, renal..., depresi&oacute;n, migra&ntilde;a, esquizofrenia, trombosis, sindrome de Down..)
+    - Riesgo, nivel de procesamiento del acido fólico menor. Este aelo esta relacionado a multiples posibles trastornos (autismo, cáncer gástrico, de pulmón, renal..., depresión, migraña, esquizofrenia, trombosis, sindrome de Down..)
     - false
   TT:
-    - Alto riesgo, nivel de procesamiento del acido f&oacute;lico muy bajo y homociste&iacute;na elevada. Este aelo esta relacionado a multiples posibles trastornos (autismo, c&aacute;ncer g&aacute;strico, de pulm&oacute;n, renal..., depresi&oacute;n, migra&ntilde;a, esquizofrenia, trombosis, sindrome de Down..)
+    - Alto riesgo, nivel de procesamiento del acido fólico muy bajo y homocisteína elevada. Este aelo esta relacionado a multiples posibles trastornos (autismo, cáncer gástrico, de pulmón, renal..., depresión, migraña, esquizofrenia, trombosis, sindrome de Down..)
     - false
 rs9340799:
   AA:
-    - Las mujeres tienen un menor riesgo de endometriosis, pero riesgo normal de c&aacute;ncer endometrial, y el deterioro cognitivo con la edad.
+    - Las mujeres tienen un menor riesgo de endometriosis, pero riesgo normal de cáncer endometrial, y el deterioro cognitivo con la edad.
     - true
   AG:
-    - Las mujeres tienen un riesgo normal de la endometriosis, menor riesgo de c&aacute;ncer endometrial y el riesgo superior del deterioro cognitivo.
+    - Las mujeres tienen un riesgo normal de la endometriosis, menor riesgo de cáncer endometrial y el riesgo superior del deterioro cognitivo.
     - true
   GG:
-    - Las mujeres tienen alto riesgo de endometriosis, pero la mitad el riesgo de c&aacute;ncer endometrial y menos deterioro cognitivo.
+    - Las mujeres tienen alto riesgo de endometriosis, pero la mitad el riesgo de cáncer endometrial y menos deterioro cognitivo.
     - false
 rs1051730:
   CC:
     - Si eres fumador, tienes muy baja dependencia a la nicotica.
     - true
   CT:
-    - Dependencia alta, con riesgo de padecer c&aacute;ncer de pulm&oacute;n
+    - Dependencia alta, con riesgo de padecer cáncer de pulmón
     - false
   TT:
-    - Dependendia muy alta, y riesgo muy alto de c&aacute;ncer de pulm&oacute;n, y posible riesgo de abuso del alcohol.
+    - Dependendia muy alta, y riesgo muy alto de cáncer de pulmón, y posible riesgo de abuso del alcohol.
     - false
 rs4988235:
   CC:
@@ -247,10 +247,10 @@ rs121965063:
     - No hay deficiencia.
     - true
   GT:
-    - Portador de la mutaci&oacute;n del factor XI, pueden presentar episodios hemorr&aacute;gicos graves
+    - Portador de la mutación del factor XI, pueden presentar episodios hemorrágicos graves
     - false
   TT:
-    - Deficiencia del factor XI, sufres de episodios hemorr&aacute;gicos graves, (hemorragias nasales, propenso a moretones, periodos menstruales abundantes y prolongados, u otras hemorragias anormales)
+    - Deficiencia del factor XI, sufres de episodios hemorrágicos graves, (hemorragias nasales, propenso a moretones, periodos menstruales abundantes y prolongados, u otras hemorragias anormales)
     - false
 rs121908747:
   CC:
@@ -258,7 +258,7 @@ rs121908747:
     - true
 rs113993960:
   --:
-    - Portador de una mutaci&oacute;n de fibrosis qu&iacute;stica
+    - Portador de una mutación de fibrosis quística
     - false
   CT:
     - No eres portador
@@ -277,20 +277,20 @@ rs1042713:
     - Perteneces al 88% y solo pierdes peso con el ejercicio intenso.
     - false
   AA:
-    - Gen&eacute;tica privilegiada, perteneces al 12% y cualquier ejercicio es bueno para perder peso.
+    - Genética privilegiada, perteneces al 12% y cualquier ejercicio es bueno para perder peso.
     - true
   TT:
-    - Gen&eacute;tica privilegiada, perteneces al 12% y cualquier ejercicio es bueno para perder peso.
+    - Genética privilegiada, perteneces al 12% y cualquier ejercicio es bueno para perder peso.
     - true
 rs4994:
   --:
     - Perteneces al 88% y solo pierdes peso con el ejercicio intenso.
     - false
   AA:
-    - Gen&eacute;tica privilegiada, perteneces al 12% y cualquier ejercicio es bueno para perder peso.
+    - Genética privilegiada, perteneces al 12% y cualquier ejercicio es bueno para perder peso.
     - true
   TT:
-    - Gen&eacute;tica privilegiada, perteneces al 12% y cualquier ejercicio es bueno para perder peso.
+    - Genética privilegiada, perteneces al 12% y cualquier ejercicio es bueno para perder peso.
     - true
 rs1799883:
   --:
@@ -332,17 +332,17 @@ rs28931568:
     - Alto riesgo de enfisema.
     - false
   AG:
-    - Portador com&uacute; Antitripsina.
+    - Portador comú Antitripsina.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs28931569:
   CC:
     - Alto riesgo de enfisema.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs5742904:
   AA:
@@ -369,37 +369,37 @@ rs121918070:
     - Normal.
     - true
   AG:
-    - Padeces de polineuropat&iacute;a amiloide familiar.
+    - Padeces de polineuropatía amiloide familiar.
     - false
   GG:
-    - Padeces de polineuropat&iacute;a amiloide familiar.
+    - Padeces de polineuropatía amiloide familiar.
     - false
 i4000378:
   DD:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   DI:
-    - C&aacute;ncer de mama.
+    - Cáncer de mama.
     - false
   II:
-    - C&aacute;ncer de mama.
+    - Cáncer de mama.
     - false
 rs80357906:
   --:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   -C:
-    - C&aacute;ncer de mama.
+    - Cáncer de mama.
     - false
 i4000377:
   DD:
-    - C&aacute;ncer de mama.
+    - Cáncer de mama.
     - false
   DI:
-    - C&aacute;ncer de mama.
+    - Cáncer de mama.
     - false
   II:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs1799945:
   CC:
@@ -413,13 +413,13 @@ rs1799945:
     - false
 rs1799963:
   AA:
-    - Propenso a la trombosis, tambi&eacute; mayor riesgo de infarto cerebral.
+    - Propenso a la trombosis, tambié mayor riesgo de infarto cerebral.
     - false
   AG:
-    - Propenso a la trombosis, tambi&eacute; mayor riesgo de infarto cerebral.
+    - Propenso a la trombosis, tambié mayor riesgo de infarto cerebral.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs6025:
   AA:
@@ -429,7 +429,7 @@ rs6025:
     - Riesgo de trombosis.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs34637584:
   AA:
@@ -439,48 +439,48 @@ rs34637584:
     - Del 15 al 30% de probabilidad de la enfermedad de Parkinson.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs121908428:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
-    - Portador de mutaci&oacute;n neurol&oacute;gico ACCPN.
+    - Portador de mutación neurológico ACCPN.
     - false
   TT:
-    - Trastorn neurol&oacute;gico ACCPN.
+    - Trastorn neurológico ACCPN.
     - false
 rs200511261:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   GG:
-    - Poliquistico enfermedad en los ri&ntilde;ones.
+    - Poliquistico enfermedad en los riñones.
     - false
 rs369925690:
   CC:
-    - Poliquistico enfermedad en los ri&ntilde;ones.
+    - Poliquistico enfermedad en los riñones.
     - false
   CT:
-    - Portador de una mutaci&oacute;n de enfermedad renal poliqu&iacute;stica.
+    - Portador de una mutación de enfermedad renal poliquística.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs137852944:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
-    - Portador de una mutaci&oacute;n de enfermedad renal poliqu&iacute;stica.
+    - Portador de una mutación de enfermedad renal poliquística.
     - false
   TT:
-    - Poliquistico enfermedad en los ri&ntilde;ones.
+    - Poliquistico enfermedad en los riñones.
     - false
 rs11549407:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de Beta Talasemia.
@@ -490,17 +490,17 @@ rs11549407:
     - false
 i4000396:
   DD:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   DI:
-    - Portador del s&iacute;ndrome de Bloom.
+    - Portador del síndrome de Bloom.
     - false
   II:
-    - Padece el s&iacute;ndrome de Bloom.
+    - Padece el síndrome de Bloom.
     - false
 rs28940279:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AC:
     - Portador de la enfermedad de Canavan.
@@ -510,13 +510,13 @@ rs28940279:
     - false
 rs28936415:
   AA:
-    - Trastorno cong&eacute;nito de la glicosilaci&oacute;n tipo 1a.
+    - Trastorno congénito de la glicosilación tipo 1a.
     - false
   AG:
-    - Portador del trastorno cong&eacute;nito de la glicosilaci&oacute;n tipo 1a.
+    - Portador del trastorno congénito de la glicosilación tipo 1a.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs80338939:
   --:
@@ -526,17 +526,17 @@ rs80338939:
     - Portador de la variante de sordera asociada.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 i4000320:
   AA:
-    - Fibrosis qu&iacute;stica.
+    - Fibrosis quística.
     - false
   AG:
-    - Portador de fibrosis qu&iacute;stica.
+    - Portador de fibrosis quística.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs4934:
   AA:
@@ -546,17 +546,17 @@ rs4934:
     - Riesgo normal.
     - null
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs671:
   AA:
-    - Riesgo alto de c&acute;ncer de es&oacute;fago, alcoholismo cr&oacute;nico.
+    - Riesgo alto de cáncer de esófago, alcoholismo crónico.
     - false
   AG:
-    - Sufre las peores resacas, riesgo de c&acute;ncer de es&oacute;fago, probablemente alcoh&oacutelico.
+    - Sufre las peores resacas, riesgo de cáncer de esófago, probablemente alcohólico.
     - false
   GG:
-    - Riesgo normal de alcoholismo, poco o ning&uacute;n enrojecimiento del rostro con la ingesta de alcohol.
+    - Riesgo normal de alcoholismo, poco o ningún enrojecimiento del rostro con la ingesta de alcohol.
     - true
 rs2736100:
   GG:
@@ -566,24 +566,24 @@ rs2736100:
     - Riesgo alto de desarrollar glioma y fibrosis pulmonar.
     - false
   TT:
-    - Muy alto riesgo de padecer una enfermedad pulmonar y c&aacute;ncer testicular, mayor riesgo de fibrosis pulmonar.
+    - Muy alto riesgo de padecer una enfermedad pulmonar y cáncer testicular, mayor riesgo de fibrosis pulmonar.
     - false
 rs10936599:
   CC:
-    - Vida m&aacute;s larga?
+    - Vida más larga?
     - true
   TT:
-    - Vida m&aacute;s corta?
+    - Vida más corta?
     - false
 rs1799884:
   AA:
-    - Las madres tendran bebes 54g m&aacute;s grandes.
+    - Las madres tendran bebes 54g más grandes.
     - null
   AG:
-    - Las madres tendran bebes 27g m&aacute;s grandes.
+    - Las madres tendran bebes 27g más grandes.
     - null
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs713598:
   CC:
@@ -597,20 +597,20 @@ rs713598:
     - null
 rs560887:
   AA:
-    - Promedio de niveles en ayunas de glucosa plasm&aacute;tica en 5.06mmol/l.
+    - Promedio de niveles en ayunas de glucosa plasmática en 5.06mmol/l.
     - true
   AG:
-    - Promedio de niveles en ayunas de glucosa plasm&aacute;tica en 5.12mmol/l.
+    - Promedio de niveles en ayunas de glucosa plasmática en 5.12mmol/l.
     - false
   GG:
-    - Promedio de niveles en ayunas de glucosa plasm&aacute;tica en 5.18mmol/l.
+    - Promedio de niveles en ayunas de glucosa plasmática en 5.18mmol/l.
     - false
 rs2814778:
   AA:
     - No eres resistente a la malaria.
     - null
   AG:
-    - Portador, quiz&aacute; resistente a la malaria.
+    - Portador, quizá resistente a la malaria.
     - true
   GG:
     - Resistente a la malaria.
@@ -627,84 +627,84 @@ rs601338:
     - false
 rs398122416:
   -C:
-    - Padeces s&iacute;ndrome de Prader-Willi-like, s&iacute;ndrome de Schaaf-Yang.
+    - Padeces síndrome de Prader-Willi-like, síndrome de Schaaf-Yang.
     - false
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs398122415:
   -T:
-    - Padeces s&iacute;ndrome de Prader-Willi-like, s&iacute;ndrome de Schaaf-Yang.
+    - Padeces síndrome de Prader-Willi-like, síndrome de Schaaf-Yang.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs200322968:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
-    - Tienes una mutaci&oacute;n del s&iacute;ndrome Orofaciodigital.
+    - Tienes una mutación del síndrome Orofaciodigital.
     - false
   TT:
-    - Padeces el s&iacute;ndrome de Orofaciodigital.
+    - Padeces el síndrome de Orofaciodigital.
     - false
 rs373900644:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
-    - Tienes una mutaci&oacute;n del s&iacute;ndrome Orofaciodigital.
+    - Tienes una mutación del síndrome Orofaciodigital.
     - false
   TT:
-    - Padeces el s&iacute;ndrome de Orofaciodigital.
+    - Padeces el síndrome de Orofaciodigital.
     - false
 rs201662623:
   CC:
-    - Padeces el s&iacute;ndrome de Orofaciodigital.
+    - Padeces el síndrome de Orofaciodigital.
     - false
   CT:
-    - Tienes una mutaci&oacute;n del s&iacute;ndrome Orofaciodigital.
+    - Tienes una mutación del síndrome Orofaciodigital.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs200649783:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AC:
-    - Tienes una mutaci&oacute;n del s&iacute;ndrome Orofaciodigital.
+    - Tienes una mutación del síndrome Orofaciodigital.
     - false
   AA:
-    - Padeces el s&iacute;ndrome de Orofaciodigital.
+    - Padeces el síndrome de Orofaciodigital.
     - false
 rs150681845:
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
-    - Tienes una mutaci&oacute;n del s&iacute;ndrome Orofaciodigital.
+    - Tienes una mutación del síndrome Orofaciodigital.
     - false
   AA:
-    - Padeces el s&iacute;ndrome de Orofaciodigital.
+    - Padeces el síndrome de Orofaciodigital.
     - false
 rs137891647:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CG:
-    - No se ve afectado, portador de una mutaci&oacute;n deficiencia Lipoyltransferase 1 (muy grave).
+    - No se ve afectado, portador de una mutación deficiencia Lipoyltransferase 1 (muy grave).
     - false
   GG:
     - Deficiencia de Lipoyltransferase 1 (muy grave).
     - false
 rs786205156:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
-    - No se ve afectado, portador de una mutaci&oacute;n deficiencia Lipoyltransferase 1 (muy grave).
+    - No se ve afectado, portador de una mutación deficiencia Lipoyltransferase 1 (muy grave).
     - false
   GG:
     - Deficiencia de Lipoyltransferase 1 (muy grave).
@@ -717,31 +717,31 @@ rs4244285:
     - Metaboliza lento varios medicamentos populares.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs4149056:
   CC:
-    - Riesgo de miopat&iacute;a.
+    - Riesgo de miopatía.
     - false
   CT:
-    - Riesgo de miopat&iacute;a.
+    - Riesgo de miopatía.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs10757278:
   AA:
-    - riesgo reducido de enfermedad cardiaca coronaria. Riesgo reducido de aneurisma cerebral y aneurisma a&oacute;rtico abdominal.
+    - riesgo reducido de enfermedad cardiaca coronaria. Riesgo reducido de aneurisma cerebral y aneurisma aórtico abdominal.
     - true
   AG:
-    - Riesgo de ataque al coraz&oacute;n. Riesgo normal de un aneurisma a&oacute;rtico abdominal y aneurisma cerebral.
+    - Riesgo de ataque al corazón. Riesgo normal de un aneurisma aórtico abdominal y aneurisma cerebral.
     - false
   GG:
-    - Riesgo de ataque al coraz&oacute;n; riesgo de aneurisma a&oacute;rtico abdominal y aneurisma cerebral.
+    - Riesgo de ataque al corazón; riesgo de aneurisma aórtico abdominal y aneurisma cerebral.
     - false
 rs1537415:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CG:
     - Riesgo alto de periodontitis.
@@ -751,10 +751,10 @@ rs1537415:
     - false
 rs1447295:
   AA:
-    - Riesgo muy alto de c&aacute;ncer de prostata.
+    - Riesgo muy alto de cáncer de prostata.
     - false
   AC:
-    - Riesgo alto de c&aacute;ncer de prostata.
+    - Riesgo alto de cáncer de prostata.
     - false
   CC:
     - Normal.
@@ -768,10 +768,10 @@ rs11803731:
     - null
 rs2395029:
   GG:
-    - Alto riesgo de hipersensibilidad a varios f&aacute;rmacos, incluyendo abacavir; riesgo de la psoriasis.
+    - Alto riesgo de hipersensibilidad a varios fármacos, incluyendo abacavir; riesgo de la psoriasis.
     - false
   GT:
-    - Riesgo de hipersensibilidad a varios f&aacute;rmacos, incluyendo abacavir; riesgo de la psoriasis.
+    - Riesgo de hipersensibilidad a varios fármacos, incluyendo abacavir; riesgo de la psoriasis.
     - false
   TT:
     - Normal.
@@ -784,34 +784,34 @@ rs61750420:
     - Portador de la enfermedad peroxisomal (Zellweger).
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs111033258:
   GG:
-    - Padeces el s&iacute;ndrome de Usher Tipo III.
+    - Padeces el síndrome de Usher Tipo III.
     - false
   GT:
-    - Portador del s&iacute;ndrome de Usher Tipo III.
+    - Portador del síndrome de Usher Tipo III.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs111033260:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
-    - Portador del s&iacute;ndrome de Usher Tipo III.
+    - Portador del síndrome de Usher Tipo III.
     - false
   TT:
-    - Padeces el s&iacute;ndrome de Usher Tipo III.
+    - Padeces el síndrome de Usher Tipo III.
     - false
 rs80358959:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AT:
-    - BRCA2 variante considerada del patogeno del c&aacute;ncer de mama.
+    - BRCA2 variante considerada del patogeno del cáncer de mama.
     - false
 rs80338899:
   AA:
@@ -821,11 +821,11 @@ rs80338899:
     - Portador de un alelo de tirosinemia tipo I.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs80338898:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de un alelo de tirosinemia tipo I.
@@ -841,11 +841,11 @@ rs80338901:
     - Portador de un alelo de tirosinemia tipo I.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs80338895:
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   GT:
     - Portador de un alelo de tirosinemia tipo I.
@@ -855,7 +855,7 @@ rs80338895:
     - false
 rs121965075:
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   GT:
     - Portador de un alelo de tirosinemia tipo I.
@@ -865,7 +865,7 @@ rs121965075:
     - false
 rs76173977:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de la enfermedad de Tay-Sachs.
@@ -875,40 +875,40 @@ rs76173977:
     - false
 rs138058578:
   AA:
-    - Probable que conduzca a un an&aacute;lisis de sangre de falsos positivos para la enfermedad de Tay Sachs.
+    - Probable que conduzca a un análisis de sangre de falsos positivos para la enfermedad de Tay Sachs.
     - false
   AG:
-    - Probable que conduzca a un an&aacute;lisis de sangre de falsos positivos para la enfermedad de Tay Sachs.
+    - Probable que conduzca a un análisis de sangre de falsos positivos para la enfermedad de Tay Sachs.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs334:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AT:
-    - Portador de, pero no afectado por, anemia de c&eacute;lulas falciformes; mayor resistencia malaria.
+    - Portador de, pero no afectado por, anemia de células falciformes; mayor resistencia malaria.
     - false
   TT:
     - Padeces anemia falciforme.
     - false
 rs80338794:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
-    - Portador principal mutaci&oacute;n de la enfermedad de Finlandia (Salla).
+    - Portador principal mutación de la enfermedad de Finlandia (Salla).
     - false
   TT:
     - Padeces la enfermedad de Salla.
     - false
 i3002517:
   AT:
-    - Rizom&eacute;lico Chondrodysplasia Punctata Tipo 1 portador.
+    - Rizomélico Chondrodysplasia Punctata Tipo 1 portador.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs80356708:
   --:
@@ -918,11 +918,11 @@ rs80356708:
     - Portador de hiperoxaluria primaria.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 i4000430:
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   GT:
     - Enfermedad de Niemann-Pick tipo A portador.
@@ -938,7 +938,7 @@ i4000381:
     - Enfermedad de Niemann-Pick tipo A portador.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 i4000383:
   DD:
@@ -948,21 +948,21 @@ i4000383:
     - Enfermedad de Niemann-Pick tipo A portador.
     - false
   II:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs104886461:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
-    - Portadora de la mutaci&oacute;n mucolipidosis tipo IV.
+    - Portadora de la mutación mucolipidosis tipo IV.
     - false
   GG:
     - Padeces de mucolipidosis tipo IV.
     - false
 i5012759:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
     - Portador de la Cadena Media de Acil-CoA deshidrogenasa deficiencia.
@@ -972,7 +972,7 @@ i5012759:
     - false
 i5012758:
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de la Cadena Media de Acil-CoA deshidrogenasa deficiencia.
@@ -982,7 +982,7 @@ i5012758:
     - false
 i5012760:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de la Cadena Media de Acil-CoA deshidrogenasa deficiencia.
@@ -992,7 +992,7 @@ i5012760:
     - false
 i5012755:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de la Cadena Media de Acil-CoA deshidrogenasa deficiencia.
@@ -1002,7 +1002,7 @@ i5012755:
     - false
 i5003117:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de la Cadena Media de Acil-CoA deshidrogenasa deficiencia.
@@ -1012,7 +1012,7 @@ i5003117:
     - false
 i5003116:
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CG:
     - Portador de la Cadena Media de Acil-CoA deshidrogenasa deficiencia.
@@ -1028,7 +1028,7 @@ i3002808:
     - Portador de la enfermedad la orina de jarabe de arce Enfermedad Tipo 1B.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 i4000422:
   AA:
@@ -1038,11 +1038,11 @@ i4000422:
     - Portador de la enfermedad la orina de jarabe de arce Enfermedad Tipo 1B.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs80356682:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de la epidermolisis bullosa.
@@ -1055,31 +1055,31 @@ rs1800546:
     - Portadora de alto riesgo de la intolerancia hereditaria a la fructosa (IHF).
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs80356489:
   CC:
-    - Portador de la enfermedad almacenamiento de gluc&oacute;geno tipo 1b.
+    - Portador de la enfermedad almacenamiento de glucógeno tipo 1b.
     - false
   CT:
-    - Padeces la enfermedad de almacenamiento de gluc&oacute;geno tipo 1b.
+    - Padeces la enfermedad de almacenamiento de glucógeno tipo 1b.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs1801175:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
-    - Portadora de la enfermedad por almacenamiento de gluc&oacute;geno, tipo 1A.
+    - Portadora de la enfermedad por almacenamiento de glucógeno, tipo 1A.
     - false
   TT:
     - Padeces glucogenosis, tipo 1A.
     - false
 rs80356769:
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   GT:
     - Portador de alelo de la enfermedad de Gaucher.
@@ -1089,17 +1089,17 @@ rs80356769:
     - false
 rs28937590:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
-    - Portadora del s&iacute;ndrome de GRACILE.
+    - Portadora del síndrome de GRACILE.
     - false
   GG:
-    - Padeces el s&iacute;ndrome de GRACILE.
+    - Padeces el síndrome de GRACILE.
     - false
 rs104886456:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AT:
     - Portador de la anemia de Fanconi.
@@ -1109,7 +1109,7 @@ rs104886456:
     - false
 rs104886457:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de la anemia de Fanconi.
@@ -1119,7 +1119,7 @@ rs104886457:
     - false
 rs104886459:
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   -G:
     - Portador de la anemia de Fanconi.
@@ -1129,7 +1129,7 @@ rs104886459:
     - false
 i4000336:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AT:
     - Portador de la anemia de Fanconi.
@@ -1139,7 +1139,7 @@ i4000336:
     - false
 i4000412:
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
     - Portador de la anemia de Fanconi.
@@ -1149,7 +1149,7 @@ i4000412:
     - false
 i4000413:
   II:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   DI:
     - Portador de la anemia de Fanconi.
@@ -1159,40 +1159,40 @@ i4000413:
     - false
 rs104895094:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
-    - Portadora de una mutaci&oacute;n fiebre mediterr&aacute;nea familiar.
+    - Portadora de una mutación fiebre mediterránea familiar.
     - false
   GG:
-    - Padeces de una fiebre mediterr&aacute;nea familiar.
+    - Padeces de una fiebre mediterránea familiar.
     - false
 rs3743930:
   CC:
-    - Puede padecer fiebre mediterr&aacute;nea.
+    - Puede padecer fiebre mediterránea.
     - false
   CG:
-    - Puede padecer fiebre mediterr&aacute;nea.
+    - Puede padecer fiebre mediterránea.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs11466023:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
-    - Puede padecer fiebre mediterr&aacute;nea.
+    - Puede padecer fiebre mediterránea.
     - false
   TT:
-    - Puede padecer fiebre mediterr&aacute;nea.
+    - Puede padecer fiebre mediterránea.
     - false
 rs137853022:
   CG:
-    - Portador de la mutaci&oacute;n disautonom&iacute;a familiar
+    - Portador de la mutación disautonomía familiar
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs3918290:
   AA:
@@ -1202,41 +1202,41 @@ rs3918290:
     - Cierta toxicidad, portador de dihidropirimidina deshidrogenasa 5-fluorouracilo.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs75527207:
   AA:
-    - Homocigotos doble para la fibrosis qu&iacute;stica G551D.
+    - Homocigotos doble para la fibrosis quística G551D.
     - false
   AG:
-    - Portador homocigotos doble para la fibrosis qu&iacute;stica G551D.
+    - Portador homocigotos doble para la fibrosis quística G551D.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs2395029:
   GG:
-    - Alto riesgo de hipersensibilidad a varios f&aacute;rmacos, incluyendo abacavir; riesgo de la psoriasis.
+    - Alto riesgo de hipersensibilidad a varios fármacos, incluyendo abacavir; riesgo de la psoriasis.
     - false
   GT:
-    - Posible riesgo de hipersensibilidad a varios f&aacute;rmacos, incluyendo abacavir; riesgo de la psoriasis.
+    - Posible riesgo de hipersensibilidad a varios fármacos, incluyendo abacavir; riesgo de la psoriasis.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs4244285:
   AA:
-    - Metabolizador lento de varios medicamentos populares; pacientes con prescripci&oacute;n de Plavix disminuyendo su efectividad, y tienen mayor riesgo de eventos cardiovasculares adversos.
+    - Metabolizador lento de varios medicamentos populares; pacientes con prescripción de Plavix disminuyendo su efectividad, y tienen mayor riesgo de eventos cardiovasculares adversos.
     - false
   AG:
-    - Pobre metabolizador de varios medicamentos populares; pacientes con prescripci&oacute;n de Plavix disminuyendo su efectividad, y tienen mayor riesgo de eventos cardiovasculares adversos.
+    - Pobre metabolizador de varios medicamentos populares; pacientes con prescripción de Plavix disminuyendo su efectividad, y tienen mayor riesgo de eventos cardiovasculares adversos.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs28399504:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
     - Metabolizador lento
@@ -1246,7 +1246,7 @@ rs28399504:
     - false
 rs55886062:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AC:
     - Portador Toxicidad 5-fluorouracilo.
@@ -1262,11 +1262,11 @@ rs8099917:
     - Moderadamente menor probabilidad de responder al tratamiento con PEG-IFNalpha / RBV.
     - false
   TT:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs28933389:
   CC:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   CT:
     - Portador de deficiencia seudocolinesterasa.
@@ -1276,43 +1276,43 @@ rs28933389:
     - false
 rs1057910:
   AA:
-    - Normal; ning&uacute;n efecto sobre el metabolismo de la warfarina.
+    - Normal; ningún efecto sobre el metabolismo de la warfarina.
     - true
   AC:
-    - Portador; reducci&oacute;n media del 40% en el metabolismo de la warfarina.
+    - Portador; reducción media del 40% en el metabolismo de la warfarina.
     - false
   CC:
-    - Reducci&oacute;n media del 80% en el metabolismo de la warfarina; la reducci&oacute;n del metabolismo de otros f&aacute;rmacos.
+    - Reducción media del 80% en el metabolismo de la warfarina; la reducción del metabolismo de otros fármacos.
     - false
 rs1800460:
   AA:
-    - Incapaz de desintoxicaci&oacute;n de subproductos de ciertos medicamentos.
+    - Incapaz de desintoxicación de subproductos de ciertos medicamentos.
     - false
   AG:
-    - Alteraci&oacute;n del metabolismo de drogas.
+    - Alteración del metabolismo de drogas.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs1142345:
   AA:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
   AG:
-    - Alteraci&oacute;n del metabolismo.
+    - Alteración del metabolismo.
     - false
   GG:
-    - Posiblemente incapaz de desintoxicaci&oacute;n de ciertas drogas.
+    - Posiblemente incapaz de desintoxicación de ciertas drogas.
     - false
 rs1800462:
   CC:
-    - Incapaz de desintoxicaci&oacute;n de ciertos medicamentos.
+    - Incapaz de desintoxicación de ciertos medicamentos.
     - false
   CG:
-    - La capacidad de desintoxicaci&oacute;n de ciertos medicamentos puede verse disminuida.
+    - La capacidad de desintoxicación de ciertos medicamentos puede verse disminuida.
     - false
   GG:
-    - Caso com&uacute;n.
+    - Caso común.
     - null
 rs12979860:
   TT:
@@ -1329,7 +1329,7 @@ rs6265:
     - Habilidades motoras con discapacidad de aprendizaje?.
     - false
   AA:
-    - Introversi&oacute;n, resistente a la depresi&oacute;n, problemas de aprendizaje habilidades motoras.
+    - Introversión, resistente a la depresión, problemas de aprendizaje habilidades motoras.
     - false
   GG:
     - Normal.
@@ -1373,23 +1373,23 @@ rs2910164:
     - false
 rs6983267:
   GT:
-    - Riesgo de c&aacute;ncer de pr&oacute;stata, la aspirina reduce el riesgo de c&aacute;ncer colorrectal.
+    - Riesgo de cáncer de próstata, la aspirina reduce el riesgo de cáncer colorrectal.
     - false
   TT:
-    - Mayor riesgo de c&aacute;ncer de pr&oacute;stata, tambi&eacute;n otros tipos de c&aacute;ncer. La aspirina reduce el riesgo de c&aacute;ncer colorrectal.
+    - Mayor riesgo de cáncer de próstata, también otros tipos de cáncer. La aspirina reduce el riesgo de cáncer colorrectal.
     - false
   GG:
     - Riesgo normal.
     - null
 rs738409:
   CC:
-    - Alta probabilidad de enfermedad hep&aacute;tica alcoh&oacute;lica, y aumento de grasa en el h&iacute;gado.
+    - Alta probabilidad de enfermedad hepática alcohólica, y aumento de grasa en el hígado.
     - false
   GG:
     - Normal
     - null
   CG:
-    - Aumento de grasa en el h&iacute;gado, las probabilidades de enfermedad hep&aacute;tica alcoh&oacute;lica.
+    - Aumento de grasa en el hígado, las probabilidades de enfermedad hepática alcohólica.
     - false
 rs2476601:
   GG:
@@ -1403,13 +1403,13 @@ rs2476601:
     - false
 rs7574865:
   GG:
-    - Riesgo normal de la artritis reumatoide, lupus eritematoso sist&eacute;mico, s&iacute;ndrome de Sj&ouml;gren, diabetes de tipo 1, y la cirrosis biliar primaria.
+    - Riesgo normal de la artritis reumatoide, lupus eritematoso sistémico, síndrome de Sjögren, diabetes de tipo 1, y la cirrosis biliar primaria.
     - null
   GT:
-    - Riesgo de la artritis reumatoide, lupus eritematoso sist&eacute;mico, s&iacute;ndrome de Sj&ouml;gren, diabetes de tipo 1, y la cirrosis biliar primaria.
+    - Riesgo de la artritis reumatoide, lupus eritematoso sistémico, síndrome de Sjögren, diabetes de tipo 1, y la cirrosis biliar primaria.
     - false
   TT:
-    - Alto riesgo de la artritis reumatoide, lupus eritematoso sist&eacute;mico, s&iacute;ndrome de Sj&ouml;gren, diabetes de tipo 1, y la cirrosis biliar primaria.
+    - Alto riesgo de la artritis reumatoide, lupus eritematoso sistémico, síndrome de Sjögren, diabetes de tipo 1, y la cirrosis biliar primaria.
     - false
 rs1800795:
   GG:
@@ -1433,13 +1433,13 @@ rs8050136:
     - false
 rs10490924:
   TT:
-    - Altisimo, riesgo de degeneraci&oacute;n por la edad.
+    - Altisimo, riesgo de degeneración por la edad.
     - false
   GG:
     - Normal.
     - null
   GT:
-    - Riesgo de degeneraci&oacute;n.
+    - Riesgo de degeneración.
     - false
 rs780094:
   AA:
@@ -1476,7 +1476,7 @@ rs16969968:
     - Normal.
     - null
   AA:
-    - Muy alta y alta dependencia a la coca&iacute;na.
+    - Muy alta y alta dependencia a la cocaína.
     - false
   AG:
     - Riego de depedencia bajo.
@@ -1493,13 +1493,13 @@ rs11614913:
     - false
 rs4481887:
   AA:
-    - Muy probable para oler metabolitos de esp&aacute;rragos en orina.
+    - Muy probable para oler metabolitos de espárragos en orina.
     - null
   AG:
-    - Muy probable para oler metabolitos de esp&aacute;rragos en orina.
+    - Muy probable para oler metabolitos de espárragos en orina.
     - null
   GG:
-    - Poco probable para oler metabolitos de esp&aacute;rragos en orina.
+    - Poco probable para oler metabolitos de espárragos en orina.
     - null
 rs12821256:
   CC:
@@ -1516,31 +1516,31 @@ rs1667394:
     - Probabilidad de ser rubio y ojos azules.
     - null
   GG:
-    - Probable que la piel sea m&aacute;s oscura.
+    - Probable que la piel sea más oscura.
     - null
 rs7816345:
   CC:
-    - Mayor tama&ntilde;o de senos.
+    - Mayor tamaño de senos.
     - null
   CT:
-    - Tama&ntilde;o de senos m&aacute;s peque&ntilde;os.
+    - Tamaño de senos más pequeños.
     - null
   TT:
-    - Tama&ntilde;o muy peque&ntilde;o.
+    - Tamaño muy pequeño.
     - null
 rs2472297:
   CC:
     - Normal.
     - true
   CT:
-    - Incremento del consumo de cafe&iacute;na
+    - Incremento del consumo de cafeína
     - null
   TT:
-    - Incremento del consumo de cafe&iacute;na
+    - Incremento del consumo de cafeína
     - null
 rs762551:
   AA:
-    - Muy r&aacute;pido.
+    - Muy rápido.
     - null
   AC:
     - Lenta.
@@ -1575,20 +1575,20 @@ rs7349332:
     - null
 rs3827760:
   CC:
-    - M&aacute;s recto, cabello m&aacute;s grueso, y el aumento de las probabilidades de tener incisivos en forma de pala.
+    - Más recto, cabello más grueso, y el aumento de las probabilidades de tener incisivos en forma de pala.
     - null
   CT:
-    - Recto, cabello m&aacute;s grueso, y el aumento de las probabilidades de tener incisivos en forma de pala.
+    - Recto, cabello más grueso, y el aumento de las probabilidades de tener incisivos en forma de pala.
     - null
   TT:
     - Normal.
     - null
 rs1042725:
   CC:
-    - Aprox. 0.8cm m&aacute;s alto
+    - Aprox. 0.8cm más alto
     - null
   CT:
-    - Aprox. 0.4cm m&aacute;s alto
+    - Aprox. 0.4cm más alto
     - null
   TT:
     - Media normal.
@@ -1645,23 +1645,23 @@ rs10871777:
     - false
 rs12970134:
   AA:
-    - Cintura para adultos m&aacute;s grande que el promedio 1.8cm.
+    - Cintura para adultos más grande que el promedio 1.8cm.
     - null
   AG:
-    - Cintura para adultos m&aacute;s grande que el promedio 0.9cm.
+    - Cintura para adultos más grande que el promedio 0.9cm.
     - null
   GG:
     - Normal.
     - null
 rs17070145:
   CC:
-    - Reducido la habilidad de memor&iacute;a.
+    - Reducido la habilidad de memoría.
     - false
   CT:
-    - Incremento de la habilidad de memor&iacute;a.
+    - Incremento de la habilidad de memoría.
     - true
   TT:
-    - Muy incrementado de la habilidad de memor&iacute;a.
+    - Muy incrementado de la habilidad de memoría.
     - true
 rs16991615:
   AA:
@@ -1695,10 +1695,10 @@ rs662799:
     - Normal.
     - true
   AG:
-    - Mayor riesgo de ataque card&iacute;aco temprano; Menos aumento de peso en las dietas altas en grasa.
+    - Mayor riesgo de ataque cardíaco temprano; Menos aumento de peso en las dietas altas en grasa.
     - false
   GG:
-    - Muy alto riesgo de ataque card&iacute;aco temprano; Menos aumento de peso en las dietas altas en grasa.
+    - Muy alto riesgo de ataque cardíaco temprano; Menos aumento de peso en las dietas altas en grasa.
     - false
 rs1800588:
   CC:
@@ -1800,10 +1800,10 @@ i5005856:
     - null
 rs9275596:
   CC:
-    - Muy al&eacute;rgico.
+    - Muy alérgico.
     - false
   CT:
-    - Al&eacute;rgico.
+    - Alérgico.
     - false
   TT:
     - Normal
@@ -1813,10 +1813,10 @@ rs7192:
     - Normal
     - null
   GT:
-    - Al&eacute;rgico.
+    - Alérgico.
     - false
   TT:
-    - Muy al&eacute;rgico.
+    - Muy alérgico.
     - false
 rs1317286:
   GG:
@@ -1923,10 +1923,10 @@ rs4320932:
     - Sin riesgo.
     - true
   AG:
-    - Riesgo bajo de padecer c&aacute;ncer de ovarios.
+    - Riesgo bajo de padecer cáncer de ovarios.
     - false
   GG:
-    - Riesgo de padecer c&aacute;ncer de ovarios.
+    - Riesgo de padecer cáncer de ovarios.
     - false
 rs1108580:
   AA:
@@ -2013,20 +2013,20 @@ rs7775228:
     - Normal.
     - true
   CT:
-    - Al&eacute;rgico.
+    - Alérgico.
     - false
   CC:
-    - Muy al&eacute;rgico
+    - Muy alérgico
     - false
 rs6269:
   AA:
     - Normal.
     - true
   AG:
-    - Peligroso, la intoxicaci&oacute;n por mercurio puede provocar bajo rendimiento cognitivo
+    - Peligroso, la intoxicación por mercurio puede provocar bajo rendimiento cognitivo
     - false
   GG:
-    - Peligroso muy alto, la intoxicaci&oacute;n por mercurio puede provocar bajo rendimiento cognitivo
+    - Peligroso muy alto, la intoxicación por mercurio puede provocar bajo rendimiento cognitivo
     - false
 rs5751876:
   TT:
@@ -2080,7 +2080,7 @@ rs2071517:
     - false
 rs662:
   TT:
-    - Riesgo, mucho cuidado con ingerir alimentos con pesticidas, puede provocar c&aacute;ncer.
+    - Riesgo, mucho cuidado con ingerir alimentos con pesticidas, puede provocar cáncer.
     - false
   CT:
     - Riesgo bajo, cuidado con ingerir alimentos con pesticidas.
@@ -2096,11 +2096,11 @@ rs1495741:
     - Lento, metabolizador de la enzima NAT2.
     - false
   GG:
-    - R&aacute;pido metabolizador.
+    - Rápido metabolizador.
     - true
 rs1799931:
   GG:
-    - Metabolizador r&aacute;pido.
+    - Metabolizador rápido.
     - true
   AG:
     - Metabolizador lento.
@@ -2116,21 +2116,21 @@ rs1208:
     - Metabolizador lento.
     - false
   AA:
-    - Metabolizador r&aacute;pido.
+    - Metabolizador rápido.
     - true
 rs1799930:
   GG:
     - Normal
     - true
   AG:
-    - Riesgo de perdida de o&iacute;do.
+    - Riesgo de perdida de oído.
     - false
   AA:
-    - Riesgo alto de perdida de o&iacute;do.
+    - Riesgo alto de perdida de oído.
     - false
 rs1799929:
   CC:
-    - Metabolizador r&aacute;pido.
+    - Metabolizador rápido.
     - true
   CT:
     - Metabolizador lento.
@@ -2146,11 +2146,11 @@ rs1801280:
     - Metabolizador lento.
     - false
   TT:
-    - Metabolizador r&aacute;pido.
+    - Metabolizador rápido.
     - true
 rs1041983:
   CC:
-    - Metabolizador r&aacute;pido.
+    - Metabolizador rápido.
     - true
   CT:
     - Metabolizador lento.
@@ -2160,7 +2160,7 @@ rs1041983:
     - false
 rs1801279:
   GG:
-    - Metabolizador r&aacute;pido.
+    - Metabolizador rápido.
     - true
   GA:
     - Metabolizador lento.
@@ -2180,23 +2180,23 @@ rs4880:
     - false
 rs2758331:
   GG:
-    - Mayor riesgo de da&ntilde;o al h&iacute;gado mientras se expone a BPA, Bisfenol A, que se encuentra algunos tipos de pl&aacute;stico, tales como botellas de agua y Tupperware, as&iacute; como de resina que recubre el interior de productos met&aacute;licos.
+    - Mayor riesgo de daño al hígado mientras se expone a BPA, Bisfenol A, que se encuentra algunos tipos de plástico, tales como botellas de agua y Tupperware, así como de resina que recubre el interior de productos metálicos.
     - false
   AG:
-    - Ligero riesgo de da&ntilde;o al h&iacute;gado mientras se expone a BPA, Bisfenol A, que se encuentra algunos tipos de pl&aacute;stico, tales como botellas de agua y Tupperware, as&iacute; como de resina que recubre el interior de productos met&aacute;licos.
+    - Ligero riesgo de daño al hígado mientras se expone a BPA, Bisfenol A, que se encuentra algunos tipos de plástico, tales como botellas de agua y Tupperware, así como de resina que recubre el interior de productos metálicos.
     - false
   AA:
     - Normal.
     - true
 rs2227956:
   AA:
-    - Probabilidades de desarrollar resistencia a la insulina cuando se expon&iacute;an a ftalatos.
+    - Probabilidades de desarrollar resistencia a la insulina cuando se exponían a ftalatos.
     - false
   AG:
     - Mayor probabilidad de desarrollar prediabetes cuando se exponen a ftalatos.
     - false
   GG:
-    - Probabilidades de desarrollar resistencia a la insulina cuando se expon&iacute;an a ftalatos.
+    - Probabilidades de desarrollar resistencia a la insulina cuando se exponían a ftalatos.
     - false
 rs2631367:
   CC:
@@ -2223,10 +2223,10 @@ rs3892097:
     - Normal.
     - true
   CT:
-    - Riesgo bajo, no ponerse en esposici&oacute;n de pesticidas.
+    - Riesgo bajo, no ponerse en esposición de pesticidas.
     - false
   TT:
-    - Riesgo, no ponerse en esposici&oacute;n de pesticidas.
+    - Riesgo, no ponerse en esposición de pesticidas.
     - false
   AA:
     - Metabolizador lento.
@@ -2346,10 +2346,10 @@ rs3766246:
     - true
 rs2295633:
   AA:
-    - Posible estr&eacute;s postraum&aacute;tico.
+    - Posible estrés postraumático.
     - false
   AG:
-    - Ligero posible estr&eacute;s postraum&aacute;tico.
+    - Ligero posible estrés postraumático.
     - false
   GG:
     - Normal.
@@ -2686,10 +2686,10 @@ rs5918:
     - true
 rs4648319:
   AA:
-    - Riesgo. Riesgo de padecer c&aacute;ncer por la ingesta de aspirinas.
+    - Riesgo. Riesgo de padecer cáncer por la ingesta de aspirinas.
     - false
   AG:
-    - Riesgo bajo. Riesgo de padecer c&aacute;ncer por la ingesta de aspirinas.
+    - Riesgo bajo. Riesgo de padecer cáncer por la ingesta de aspirinas.
     - false
   GG:
     - Normal.
@@ -2706,10 +2706,10 @@ rs6277:
     - true
 rs10156191:
   TT:
-    - Riesgo. Incremento riesgo en migra&ntilde;as y hipersensibilidad al ibuprofeno.
+    - Riesgo. Incremento riesgo en migrañas y hipersensibilidad al ibuprofeno.
     - false
   CT:
-    - Riesgo bajo. Incremento riesgo en migra&ntilde;as y hipersensibilidad al ibuprofeno.
+    - Riesgo bajo. Incremento riesgo en migrañas y hipersensibilidad al ibuprofeno.
     - false
   CC:
     - Normal.
@@ -3009,10 +3009,10 @@ rs3087243:
     - Riesgo.
     - false
   AG:
-    - Riesgo bajo. Mejor respuesta en asm&aacute;ticos.
+    - Riesgo bajo. Mejor respuesta en asmáticos.
     - false
   GG:
-    - Normal. Mejor respuesta en asm&aacute;ticos.
+    - Normal. Mejor respuesta en asmáticos.
     - true
 rs5065:
   GG:
