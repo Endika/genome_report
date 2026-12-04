@@ -1,3 +1,7 @@
+import os
+import subprocess
+import sys
+
 import pytest
 
 from genome import GenomeReport
@@ -275,3 +279,40 @@ def test_make_report_falls_back_to_the_no_results_label(rendered):
     assert empty["repute"] is None
     assert empty["total_snp"] == 2
     assert "icon" not in empty
+
+
+def test_load_files_keeps_line_breaks_inside_quoted_fields(tmp_path):
+    genome_file = tmp_path / "genome.txt"
+    genome_file.write_bytes(b'# header\trow\twith\tfour\nrs1\t1\t100\t"A\r\nB"\n')
+
+    genome_report = GenomeReport(str(genome_file))
+
+    assert genome_report.genoma_data == {"rs1": ["1", "A\r\nB"]}
+
+
+def test_report_is_read_and_written_as_utf8_whatever_the_locale(tmp_path):
+    genome_file = tmp_path / "genome.txt"
+    genome_file.write_text(
+        "# rsid\tchromosome\tposition\tgenotype\n# ñ\tá\tí\tó\n",
+        encoding="utf-8",
+    )
+    script = (
+        "import sys; from genome import GenomeReport;"
+        "GenomeReport(sys.argv[1]).make_report()"
+    )
+    env = {
+        **os.environ,
+        "PYTHONPATH": str(BASE_DIR),
+        "LC_ALL": "C",
+        "PYTHONUTF8": "0",
+        "PYTHONCOERCECLOCALE": "0",
+    }
+
+    subprocess.run(
+        [sys.executable, "-c", script, str(genome_file)],
+        cwd=tmp_path,
+        env=env,
+        check=True,
+    )
+
+    assert "Informe gen" in (tmp_path / "my_report.html").read_text(encoding="utf-8")
