@@ -6,6 +6,12 @@ import yaml
 from jinja2 import Environment, FileSystemLoader
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+ENCODING = "utf-8"
+
+
+def _load_yaml(path):
+    with open(path, encoding=ENCODING) as yaml_file:
+        return yaml.safe_load(yaml_file)
 
 
 class GenomeReport:
@@ -37,20 +43,17 @@ class GenomeReport:
             .render(context)
         )
         with open(
-            "{}.html".format(self.conf["output_name"]), "w", encoding="utf-8"
+            "{}.html".format(self.conf["output_name"]), "w", encoding=ENCODING
         ) as output_file:
             output_file.write(result)
 
     def load_files(self):
         """Load all files YAML and CSV."""
-        with open(self.conf["report"], encoding="utf-8") as report_file:
-            self.report = yaml.safe_load(report_file)
-        with open(self.conf["snp"], encoding="utf-8") as snp_file:
-            self.snp = yaml.safe_load(snp_file)
-        with open(self.conf["labels"], encoding="utf-8") as labels_file:
-            self.labels = yaml.safe_load(labels_file)
+        self.report = _load_yaml(self.conf["report"])
+        self.snp = _load_yaml(self.conf["snp"])
+        self.labels = _load_yaml(self.conf["labels"])
         with open(
-            self.conf["genome_file"], encoding="utf-8", newline=""
+            self.conf["genome_file"], encoding=ENCODING, newline=""
         ) as genome_file:
             self.genoma_data = list(csv.reader(genome_file, delimiter="\t"))
         self.genoma_data = [x for x in self.genoma_data if len(x) == 4][1:]
@@ -104,11 +107,11 @@ class GenomeReport:
         result = []
         good = bad = total = 0
         for snp in snp_list:
-            genotype_info = self.genoma_data.get(snp, False)
+            genotype_info = self.genoma_data.get(snp)
             if genotype_info:
-                genotype_results = self.snp.get(snp, False)
+                genotype_results = self.snp.get(snp)
                 if genotype_results:
-                    result_info = genotype_results.get(genotype_info[1], False)
+                    result_info = genotype_results.get(genotype_info[1])
                     if not result_info:
                         result_info = self.search_alelo(
                             genotype_results, genotype_info[1]
@@ -141,13 +144,13 @@ class GenomeReport:
                 test_result = {"title": test_data["title"]}
                 test_result["total_snp"] = len(test_data["snp"])
                 test_result.update(self._check_snp(test_data["snp"]))
-                if test_result["snp"] and test_data.get("icon_result", False):
+                if test_result["snp"] and test_data.get("icon_result"):
                     test_result["icon"] = test_data["icon_result"].get(
                         test_result["repute"], False
                     )
                 if test_result["snp"]:
                     result[category]["data"].append(test_result)
-                elif test_data.get("default", False):
+                elif test_data.get("default"):
                     test_result["default"] = test_data["default"]
                     test_result["repute"] = True
                     result[category]["data"].append(test_result)
