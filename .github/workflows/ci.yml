@@ -21,12 +21,27 @@ jobs:
         with:
           enable-cache: true
           python-version: "3.12"
-      - run: uv sync --locked
-      - run: uv run pytest -q
+      - run: make install
+      - run: make check
+
+  mutation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+          python-version: "3.12"
+      - run: make install
+      - run: make mutation
+      - name: List surviving mutants
+        if: failure()
+        run: uv run --locked mutmut results
 
   all-green:
     name: all-green
-    needs: [test]
+    needs: [test, mutation]
     if: always()
     runs-on: ubuntu-latest
     steps:
