@@ -82,11 +82,12 @@ class GenomeReport:
             bad += 1
         return good, bad
 
-    def _check_repute(self, good, bad):
+    def _check_repute(self, good, bad) -> bool | None:
         if good > bad:
             return True
-        elif bad > good:
+        if bad > good:
             return False
+        return None
 
     def _make_return(self, result, good, bad, total):
         if len(result) <= 0:
