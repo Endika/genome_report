@@ -137,7 +137,9 @@ def test_get_opt_fills_the_configuration(argv, expected):
     assert conf == expected
 
 
-@pytest.mark.parametrize("argv", [[], ["-o", "out"], ["-h"], ["-x"], ["-X"], ["-g"]])
+@pytest.mark.parametrize(
+    "argv", [[], ["-o", "out"], ["-h"], ["-x"], ["-X", "-g", "a.txt"], ["-g"]]
+)
 def test_get_opt_prints_help_without_a_valid_genome_option(argv):
     with pytest.raises(SystemExit) as exit_info:
         report.get_opt(
