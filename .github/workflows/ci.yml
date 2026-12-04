@@ -2,7 +2,6 @@ name: CI
 
 on:
   pull_request:
-  workflow_dispatch:
 
 permissions:
   contents: read
@@ -12,39 +11,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  test:
-    name: tests
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v7
-        with:
-          enable-cache: true
-          python-version: "3.12"
-      - run: make install
-      - run: make check
-
-  mutation:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v7
-        with:
-          enable-cache: true
-          python-version: "3.12"
-      - run: make install
-      - run: make mutation
-      - name: List surviving mutants
-        if: failure()
-        run: uv run --locked mutmut results
-
-  all-green:
-    name: all-green
-    needs: [test, mutation]
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - name: every required job must have succeeded
-        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped')
-        run: exit 1
+  ci:
+    uses: Endika/.github/.github/workflows/python-ci.yml@v1
+    with:
+      python-version: "3.12"
+      python-versions: '["3.12"]'
