@@ -9,3 +9,6 @@ __pycache__/
 
 # Generated reports
 /*.html
+
+# Mutation testing
+mutants/

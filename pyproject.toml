@@ -11,9 +11,23 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "mutmut==3.10.0",
+    "mypy",
     "pytest>=8",
+    "ruff",
+    "types-pyyaml",
 ]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
+
+[tool.mypy]
+files = ["genome", "report.py"]
+
+[tool.ruff]
+extend-exclude = ["mutants"]
+
+[tool.mutmut]
+source_paths = ["genome/", "report.py"]
+also_copy = ["tests/", "data/", "demo/", "template/"]
