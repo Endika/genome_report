@@ -1,6 +1,4 @@
-import os
-import subprocess
-import sys
+import builtins
 
 import pytest
 
@@ -290,29 +288,25 @@ def test_load_files_keeps_line_breaks_inside_quoted_fields(tmp_path):
     assert genome_report.genoma_data == {"rs1": ["1", "A\r\nB"]}
 
 
-def test_report_is_read_and_written_as_utf8_whatever_the_locale(tmp_path):
-    genome_file = tmp_path / "genome.txt"
-    genome_file.write_text(
-        "# rsid\tchromosome\tposition\tgenotype\n# ñ\tá\tí\tó\n",
-        encoding="utf-8",
-    )
-    script = (
-        "import sys; from genome import GenomeReport;"
-        "GenomeReport(sys.argv[1]).make_report()"
-    )
-    env = {
-        **os.environ,
-        "PYTHONPATH": str(BASE_DIR),
-        "LC_ALL": "C",
-        "PYTHONUTF8": "0",
-        "PYTHONCOERCECLOCALE": "0",
-    }
+@pytest.fixture
+def ascii_locale(monkeypatch):
+    real_open = builtins.open
 
-    subprocess.run(
-        [sys.executable, "-c", script, str(genome_file)],
-        cwd=tmp_path,
-        env=env,
-        check=True,
+    def open_with_ascii_default(file, mode="r", *args, encoding=None, **kwargs):
+        return real_open(file, mode, *args, encoding=encoding or "ascii", **kwargs)
+
+    monkeypatch.setattr(builtins, "open", open_with_ascii_default)
+
+
+def test_report_is_read_and_written_as_utf8_whatever_the_locale(
+    tmp_path, monkeypatch, ascii_locale
+):
+    monkeypatch.chdir(tmp_path)
+    genome_file = tmp_path / "genome.txt"
+    genome_file.write_bytes(
+        "# rsid\tchromosome\tposition\tgenotype\n# ñ\tá\tí\tó\n".encode()
     )
+
+    GenomeReport(str(genome_file)).make_report()
 
     assert "Informe gen" in (tmp_path / "my_report.html").read_text(encoding="utf-8")
