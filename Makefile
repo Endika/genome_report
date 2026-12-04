@@ -19,6 +19,9 @@ types:
 test:
 	$(RUN) pytest -q
 
+test-cov:
+	$(RUN) pytest --cov --cov-report=term-missing
+
 mutation:
 	$(RUN) mutmut run
 	test -z "$$($(RUN) mutmut results)"

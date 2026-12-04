@@ -11,6 +11,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "pytest-cov>=7",
     "mutmut==3.10.0",
     "mypy",
     "pytest>=8",
@@ -31,3 +32,9 @@ extend-exclude = ["mutants"]
 [tool.mutmut]
 source_paths = ["genome/", "report.py"]
 also_copy = ["tests/", "data/", "demo/", "template/"]
+
+[tool.coverage.run]
+source = ["genome", "report"]
+
+[tool.coverage.report]
+fail_under = 99

@@ -12,3 +12,4 @@ __pycache__/
 
 # Mutation testing
 mutants/
+.coverage
