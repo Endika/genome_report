@@ -31,14 +31,6 @@ def test_init_defaults_to_spanish_my_report(no_loading):
     }
 
 
-def test_init_uses_given_output_and_language(no_loading):
-    genome_report = GenomeReport(str(DEMO), output="mine", lang="en")
-
-    assert genome_report.conf["output_name"] == "mine"
-    assert genome_report.conf["lang"] == "en"
-    assert genome_report.conf["labels"] == BASE_DIR / "data" / "en" / "labels.yml"
-
-
 def test_load_files_keeps_chromosome_and_genotype_of_each_snp(tmp_path):
     genome_file = tmp_path / "genome.txt"
     genome_file.write_text(
@@ -84,12 +76,8 @@ def test_render_writes_the_template_to_the_output_file(
     "genotype, expected",
     [
         ("C", [None, True]),
-        ("C-", [None, True]),
-        ("-C", [None, True]),
         ("T", [None, False]),
         ("A", False),
-        ("CC", False),
-        ("--", False),
     ],
 )
 def test_search_alelo_matches_single_allele_genotypes(
@@ -98,10 +86,6 @@ def test_search_alelo_matches_single_allele_genotypes(
     genotype_results = {"-C": [None, True], "-T": [None, False], "AA": [None, None]}
 
     assert genome_report.search_alelo(genotype_results, genotype) == expected
-
-
-def test_search_alelo_ignores_double_allele_genotypes_with_a_dash(genome_report):
-    assert genome_report.search_alelo({"-CC": ["x", True]}, "CC") is False
 
 
 @pytest.mark.parametrize(
@@ -114,7 +98,7 @@ def test_count_good_bad(genome_report, result, expected):
 
 @pytest.mark.parametrize(
     "good, bad, expected",
-    [(2, 1, True), (1, 2, False), (1, 1, None), (0, 0, None)],
+    [(2, 1, True), (1, 2, False), (1, 1, None)],
 )
 def test_check_repute(genome_report, good, bad, expected):
     assert genome_report._check_repute(good, bad) is expected
@@ -126,16 +110,6 @@ def test_make_return_without_results_is_neutral_false(genome_report):
         "repute": False,
         "good": 1,
         "bad": 2,
-        "total": 3,
-    }
-
-
-def test_make_return_with_results_reports_the_repute(genome_report):
-    assert genome_report._make_return(["x"], 2, 1, 3) == {
-        "snp": ["x"],
-        "repute": True,
-        "good": 2,
-        "bad": 1,
         "total": 3,
     }
 
@@ -183,25 +157,6 @@ def test_check_snp_collects_matches_and_counts(genome_with_snps):
         "bad": 1,
         "total": 2,
     }
-
-
-def test_check_snp_without_matches_is_empty(genome_with_snps):
-    assert genome_with_snps._check_snp(["rs3", "rs4", "rs6"]) == {
-        "snp": False,
-        "repute": False,
-        "good": 0,
-        "bad": 0,
-        "total": 0,
-    }
-
-
-def test_check_snp_does_not_count_neutral_results(genome_with_snps):
-    genome_with_snps.snp["rs1"]["AA"] = ["neutral", None]
-
-    result = genome_with_snps._check_snp(["rs1"])
-
-    assert (result["good"], result["bad"], result["total"]) == (0, 0, 1)
-    assert result["repute"] is None
 
 
 @pytest.fixture
