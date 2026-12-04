@@ -1,9 +1,11 @@
 import html
+import sys
 from pathlib import Path
 
 import pytest
 import yaml
 
+import report
 from genome import GenomeReport
 
 DEMO = Path(__file__).resolve().parent.parent / "demo" / "male01.txt"
@@ -92,3 +94,82 @@ def test_every_snp_result_is_good_bad_or_neutral(lang):
         if result[1] not in (True, False, None)
     ]
     assert invalid == []
+
+
+def test_help_prints_the_usage_and_exits(monkeypatch, capsys):
+    monkeypatch.setattr(sys, "argv", ["report.py"])
+
+    with pytest.raises(SystemExit) as exit_info:
+        report._print_help()
+
+    assert exit_info.value.code == 2
+    assert capsys.readouterr().out == (
+        "report.py -g <genome_file.txt> [-o my_report_name] [-l es]\n"
+    )
+
+
+@pytest.mark.parametrize(
+    "argv, expected",
+    [
+        (
+            ["-g", "a.txt"],
+            {"genome_file": "a.txt", "output": "my_report", "lang": "es"},
+        ),
+        (
+            ["--genome", "a.txt"],
+            {"genome_file": "a.txt", "output": "my_report", "lang": "es"},
+        ),
+        (
+            ["-g", "a", "-o", "out", "-l", "en"],
+            {"genome_file": "a", "output": "out", "lang": "en"},
+        ),
+        (
+            ["-g", "a", "--output", "out", "--lang", "en"],
+            {"genome_file": "a", "output": "out", "lang": "en"},
+        ),
+    ],
+)
+def test_get_opt_fills_the_configuration(argv, expected):
+    conf = {"genome_file": False, "output": "my_report", "lang": "es"}
+
+    report.get_opt(argv, conf)
+
+    assert conf == expected
+
+
+@pytest.mark.parametrize("argv", [[], ["-o", "out"], ["-h"], ["-x"], ["-g"]])
+def test_get_opt_prints_help_without_a_valid_genome_option(argv):
+    with pytest.raises(SystemExit) as exit_info:
+        report.get_opt(
+            argv, {"genome_file": False, "output": "my_report", "lang": "es"}
+        )
+
+    assert exit_info.value.code == 2
+
+
+@pytest.fixture
+def made_reports(monkeypatch):
+    calls = []
+
+    class FakeGenomeReport:
+        def __init__(self, genome_file, output, lang):
+            self.args = (genome_file, output, lang)
+
+        def make_report(self):
+            calls.append(self.args)
+
+    monkeypatch.setattr(report, "GenomeReport", FakeGenomeReport)
+    return calls
+
+
+@pytest.mark.parametrize(
+    "argv, expected",
+    [
+        (["-g", "a.txt"], ("a.txt", "my_report", "es")),
+        (["-g", "a.txt", "-o", "out", "-l", "en"], ("a.txt", "out", "en")),
+    ],
+)
+def test_main_makes_the_report(made_reports, argv, expected):
+    report.main(argv)
+
+    assert made_reports == [expected]

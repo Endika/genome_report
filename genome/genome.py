@@ -61,21 +61,19 @@ class GenomeReport:
 
     def search_alelo(self, genotype_results, g):
         """Detect alelo for example -C."""
-        if "-" in g:
-            g = g.replace("-", "")
+        g = g.replace("-", "")
         for genotype in genotype_results:
             if "-" in genotype:
                 alelo = genotype.replace("-", "")
-                if len(alelo) == 1 and alelo in (g, g[::-1]):
+                if len(alelo) == 1 and alelo == g:
                     return genotype_results[genotype]
         return False
 
     def _count_good_bad(self, good, bad, result):
-        if result is not None:
-            if result is True:
-                good += 1
-            elif result is False:
-                bad += 1
+        if result is True:
+            good += 1
+        elif result is False:
+            bad += 1
         return good, bad
 
     def _check_repute(self, good, bad):
@@ -147,7 +145,7 @@ class GenomeReport:
                     test_result["icon"] = test_data["icon_result"].get(
                         test_result["repute"], False
                     )
-                if test_result["snp"] and len(test_result["snp"]) > 0:
+                if test_result["snp"]:
                     result[category]["data"].append(test_result)
                 elif test_data.get("default", False):
                     test_result["default"] = test_data["default"]
@@ -157,8 +155,6 @@ class GenomeReport:
                     test_result["default"] = self.labels["no_results"]
                     test_result["repute"] = None
                     result[category]["data"].append(test_result)
-            # if len(result[category]['data']) <= 0:
-            #     del result[category]
         self.render(
             {"result": result, "labels": self.labels, "lang": self.conf["lang"]}
         )

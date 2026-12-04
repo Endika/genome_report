@@ -10,11 +10,9 @@ def _print_help():
     sys.exit(2)
 
 
-def _parse_params(argv, opts, conf):
+def _parse_params(opts, conf):
     for opt, arg in opts:
-        if opt == "-h":
-            _print_help()
-        elif opt in ("-g", "--genome"):
+        if opt in ("-g", "--genome"):
             conf["genome_file"] = arg
         elif opt in ("-o", "--output"):
             conf["output"] = arg
@@ -28,7 +26,7 @@ def get_opt(argv, conf):
         opts, _args = getopt.getopt(argv, "g:o:l:", ["genome=", "output=", "lang="])
     except getopt.GetoptError:
         _print_help()
-    _parse_params(argv, opts, conf)
+    _parse_params(opts, conf)
     if not conf["genome_file"]:
         _print_help()
 
