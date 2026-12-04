@@ -18,7 +18,7 @@ DEMOS = sorted(DEMO.parent.glob("*.txt"))
         (
             "es",
             ["Salud", "Enfermedades", "Social", "Rasgos", "Dieta"],
-            "Alteraci&oacute;n del rendimiento muscular, posible corredor.",
+            "Alteración del rendimiento muscular, posible corredor.",
         ),
         (
             "en",

@@ -2,17 +2,17 @@ health:
   title: Salud
   icon: health.png
   data:
-    - title: Gen&eacute;tica muscular
+    - title: Genética muscular
       # icon_result:
       #   true: athlete.png
       #   null: runner.png
       snp:
         - rs1815739
-    - title: Probabilidad de c&aacute;ncer
+    - title: Probabilidad de cáncer
       snp:
         - rs2910164
       default: Felicidades parece que no pasa nada.
-    - title: Riesgo de c&aacute;ncer pulmonar
+    - title: Riesgo de cáncer pulmonar
       snp:
         - rs2606345
       default: Felicidades parece que no pasa nada.
@@ -22,7 +22,7 @@ health:
         - rs7903146
         - rs12255372
         - rs8050136
-    - title: Riesgo de padecer un ataque card&iacute;aco?
+    - title: Riesgo de padecer un ataque cardíaco?
       snp:
         - rs662799
         - rs10757278
@@ -37,10 +37,10 @@ health:
     - title: Riesgo de padecer una enfermedad coronaria
       snp:
         - rs1333049
-    - title: Riesgo de metabolismo de folato y/o varios c&aacute;ncer
+    - title: Riesgo de metabolismo de folato y/o varios cáncer
       snp:
         - rs1801133
-    - title: Receptores de Estr&oacute;genos (Fertilidad)
+    - title: Receptores de Estrógenos (Fertilidad)
       snp:
         - rs9340799
     - title: Deficiencia de factor XI?
@@ -49,34 +49,34 @@ health:
     - title: Falta de hierro?
       snp:
         - rs1799945
-      default: Menudo lobezno est&aacute;s hecho.
+      default: Menudo lobezno estás hecho.
     - title: Trombosis e infarto cerebral
       snp:
         - rs1799963
         - rs6025
-    - title: Poliqu&iacute;stico?
+    - title: Poliquístico?
       snp:
         - rs200511261
         - rs369925690
         - rs137852944
-    - title: Trastorno cong&eacute;nito de la glicosilaci&oacute;n
+    - title: Trastorno congénito de la glicosilación
       snp:
         - rs28936415
     - title: Sordera asociada
       snp:
         - rs80338939
         - rs1799930
-    - title: Vida m&aacute;s larga?
+    - title: Vida más larga?
       snp:
         - rs10936599
     - title: Medicamentos
       snp:
         - rs4244285
         - rs3892097
-    - title: Riesgo de miopat&iacute;a.
+    - title: Riesgo de miopatía.
       snp:
         - rs4149056
-      default: La vista igual que la de un &aacute;guila.
+      default: La vista igual que la de un águila.
     - title: Hipersensibilidad
       snp:
         - rs2395029
@@ -101,7 +101,7 @@ health:
       snp:
         - rs3766246
         - rs2295633
-    - title: Respuesta a los antipsic&oacute;ticos
+    - title: Respuesta a los antipsicóticos
       snp:
         - rs2241220
         - rs6837793
@@ -144,7 +144,7 @@ health:
         - rs1128503
         - rs20417
         - rs5275
-    - title: Presi&oacute;n arterial
+    - title: Presión arterial
       snp:
         - rs3892097
         - rs3918226
@@ -183,7 +183,7 @@ health:
         - rs28364072
         - rs37973
         - rs3087243
-    - title: Respuesta a los medicamentos diur&eacute;ticos
+    - title: Respuesta a los medicamentos diuréticos
       snp:
         - rs5065
     - title: Respuesta a litio
@@ -209,16 +209,16 @@ health:
     - title: Riesgo de enfermedades
       snp:
         - rs7574865
-    - title: Riesgo de degeneraci&oacute;n macular
+    - title: Riesgo de degeneración macular
       snp:
         - rs10490924
-    - title: Sufrir consecuencias metab&oacute;licas
+    - title: Sufrir consecuencias metabólicas
       snp:
         - rs780094
     - title: Riesgo Padecer enfermedades autoinmunes
       snp:
         - rs11209026
-    - title: Riesgo a padecer varios tipos de c&aacute;ncer
+    - title: Riesgo a padecer varios tipos de cáncer
       snp:
         - rs11614913
     - title: Alergia al polen?
@@ -234,10 +234,10 @@ health:
     - title: Riesgo por toxidadad de mercurio?
       snp:
         - rs6269
-    - title: Riesgo de ansiedad y p&aacute;nico despu&eacute;s de la ingesti&oacute;n de cafe&iacute;na?
+    - title: Riesgo de ansiedad y pánico después de la ingestión de cafeína?
       snp:
         - rs5751876
-    - title: Riesgo de padecer estr&eacute;s?
+    - title: Riesgo de padecer estrés?
       snp:
         - rs1800566
     - title: Riesgo de esquizofrenia
@@ -272,7 +272,7 @@ health:
         - rs2319398
         - rs1364043
         - rs11030101
-    - title: Respuesta a los medicamentos antiepil&eacute;pticos
+    - title: Respuesta a los medicamentos antiepilépticos
       snp:
         - rs2229109
 diseases:
@@ -284,14 +284,14 @@ diseases:
         - rs429358
         - rs7412
         - rs4934
-    - title: C&aacute;ncer de mama
+    - title: Cáncer de mama
       snp:
         - rs1045485
         - i4000378
         - rs80357906
         - i4000377
         - rs80358959
-    - title: C&aacute;ncer de ovarios
+    - title: Cáncer de ovarios
       snp:
         - rs4320932
     - title: Resistencia del virus VIH
@@ -300,7 +300,7 @@ diseases:
         - rs9264942
         - rs2572886
         - i3003626
-    - title: Portador de fibrosis qu&iacute;stica?
+    - title: Portador de fibrosis quística?
       snp:
         - rs121908747
         - rs113993960
@@ -316,13 +316,13 @@ diseases:
       snp:
         - rs5742904
         - rs144467873
-    - title: Polineuropat&iacute;a amiloide
+    - title: Polineuropatía amiloide
       snp:
         - rs121918070
     - title: Parkinson
       snp:
         - rs34637584
-    - title: Trastorno neurol&oacute;gico
+    - title: Trastorno neurológico
       snp:
         - rs121908428
     - title: Anemia?
@@ -349,11 +349,11 @@ diseases:
     - title: Resistencia al notrovirus?
       snp:
         - rs601338
-    - title: S&iacute;ndrome de Prader-Willi-like, s&iacute;ndrome de Schaaf-Yang.
+    - title: Síndrome de Prader-Willi-like, síndrome de Schaaf-Yang.
       snp:
         - rs398122416
         - rs398122415
-    - title: S&iacute;ndrome Orofaciodigital
+    - title: Síndrome Orofaciodigital
       snp:
         - rs200322968
         - rs373900644
@@ -364,17 +364,17 @@ diseases:
       snp:
         - rs137891647
         - rs786205156
-    - title: Riesgo de periodontitis (Inflamaci&oacute;n de las enc&iacute;as)
+    - title: Riesgo de periodontitis (Inflamación de las encías)
       snp:
         - rs1537415
-    - title: C&aacute;ncer de prostata
+    - title: Cáncer de prostata
       snp:
         - rs1447295
         - rs6983267
     - title: Enfermedad peroxisomal
       snp:
         - rs61750420
-    - title: S&iacute;ndrome de Usher Tipo III
+    - title: Síndrome de Usher Tipo III
       snp:
         - rs111033258
         - rs111033260
@@ -395,7 +395,7 @@ diseases:
     - title: Enfermedad de Salla
       snp:
         - rs80338794
-    - title: Rizom&eacute;lico Chondrodysplasia Punctata Tipo 1
+    - title: Rizomélico Chondrodysplasia Punctata Tipo 1
       snp:
         - i3002517
     - title: Hiperoxaluria primaria.
@@ -424,22 +424,22 @@ diseases:
     - title: Enfermedad de la epidermolisis bullosa
       snp:
         - rs80356682
-    - title: Enfermedad almacenamiento de gluc&oacute;geno tipo 1B, 1A
+    - title: Enfermedad almacenamiento de glucógeno tipo 1B, 1A
       snp:
         - rs80356489
         - rs1801175
     - title: Enfermedad de Gaucher
       snp:
         - rs80356769
-    - title: S&iacute;ndrome de GRACILE
+    - title: Síndrome de GRACILE
       snp:
         - rs28937590
-    - title: Fiebre mediterr&aacute;nea
+    - title: Fiebre mediterránea
       snp:
         - rs104895094
         - rs3743930
         - rs11466023
-    - title: Disautonom&iacute;a familiar
+    - title: Disautonomía familiar
       snp:
         - rs137853022
     - title: Toxicidad 5-fluorouracilo, dihidropirimidina deshidrogenasa
@@ -461,7 +461,7 @@ diseases:
     - title: Riesgo de IL6
       snp:
         - rs1800795
-    - title: EPOC enfermedad pulmonar obstructiva cr&oacute;nica
+    - title: EPOC enfermedad pulmonar obstructiva crónica
       snp:
         - rs28929474
         - rs17580
@@ -469,7 +469,7 @@ social:
   title: Social
   icon: social.png
   data:
-    - title: Eres emp&aacute;tico?
+    - title: Eres empático?
       snp:
         - rs53576
     - title: Influencia en el placer de los alimentos
@@ -499,14 +499,14 @@ features:
       snp:
         - rs7495174
         - rs12913832
-    - title: Cera de o&iacute;do y olor corporal
+    - title: Cera de oído y olor corporal
       snp:
         - rs17822931
-    - title: Memor&iacute;a y atenci&oacute;n
+    - title: Memoría y atención
       snp:
         - rs4680
         - rs17070145
-    - title: Pron&oacute;stico del tama&ntilde;o del bebe
+    - title: Pronóstico del tamaño del bebe
       snp:
         - rs1799884
     - title: Te gustan los sabores amargos?
@@ -528,16 +528,16 @@ features:
       snp:
         - rs12821256
         - rs1667394
-    - title: Tama&ntilde;o de senos.
+    - title: Tamaño de senos.
       snp:
         - rs7816345
-    - title: Consumo de cafe&iacute;na
+    - title: Consumo de cafeína
       snp:
         - rs2472297
-    - title: Como metabolizas la cafe&iacute;na
+    - title: Como metabolizas la cafeína
       snp:
         - rs762551
-    - title: Aparici&oacute;n de la primera menstruaci&oacute;n
+    - title: Aparición de la primera menstruación
       snp:
         - rs7759938
     - title: Pecoso?
@@ -549,13 +549,13 @@ features:
         - rs11803731
         - rs17646946
         - rs7349332
-    - title: Caracter&iacute;sticas del pelo
+    - title: Características del pelo
       snp:
         - rs3827760
     - title: Altura
       snp:
         - rs1042725
-    - title: Tama&ntilde;o de cintura
+    - title: Tamaño de cintura
       snp:
         - rs12970134
     - title: Menopausia
@@ -570,7 +570,7 @@ features:
     - title: Prefieres algo dulce?
       snp:
         - rs838133
-    - title: Dalt&oacute;nico
+    - title: Daltónico
       snp:
         - rs35104847
         - rs5989620
@@ -586,7 +586,7 @@ diet:
   title: Dieta
   icon: diet.png
   data:
-    - title: Riesgo de padecer c&aacute;ncer de prostata por estar expuesto a pesticidas?
+    - title: Riesgo de padecer cáncer de prostata por estar expuesto a pesticidas?
       snp:
         - rs4242382
     - title: Metaboliza enzima NAT2
@@ -615,7 +615,7 @@ diet:
       snp:
         - rs9275596
         - rs7192
-    - title: C&oacute;mo perder peso?
+    - title: Cómo perder peso?
       snp:
         - rs4994
         - rs1042713

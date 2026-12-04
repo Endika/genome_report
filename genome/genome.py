@@ -3,7 +3,7 @@ from pathlib import Path
 from typing import Any
 
 import yaml
-from jinja2 import Environment, FileSystemLoader
+from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENCODING = "utf-8"
@@ -38,7 +38,10 @@ class GenomeReport:
     def render(self, context, template="report.html"):
         """Make report to html."""
         result = (
-            Environment(loader=FileSystemLoader(BASE_DIR / "template"))
+            Environment(
+                loader=FileSystemLoader(BASE_DIR / "template"),
+                autoescape=select_autoescape(),
+            )
             .get_template(template)
             .render(context)
         )

@@ -1413,13 +1413,13 @@ rs2476601:
     - false
 rs7574865:
   GG:
-    - Normal risk of rheumatoid arthritis, systemic lupus erythematosus, Sj&ouml;gren's syndrome, type 1 diabetes, and primary biliary cirrhosis.
+    - Normal risk of rheumatoid arthritis, systemic lupus erythematosus, Sjögren's syndrome, type 1 diabetes, and primary biliary cirrhosis.
     - null
   GT:
-    - Risk of rheumatoid arthritis, systemic lupus erythematosus, Sj&ouml;gren's syndrome, type 1 diabetes, and primary biliary cirrhosis.
+    - Risk of rheumatoid arthritis, systemic lupus erythematosus, Sjögren's syndrome, type 1 diabetes, and primary biliary cirrhosis.
     - false
   TT:
-    - High risk of rheumatoid arthritis, systemic lupus erythematosus, Sj&ouml;gren's syndrome, type 1 diabetes, and primary biliary cirrhosis.
+    - High risk of rheumatoid arthritis, systemic lupus erythematosus, Sjögren's syndrome, type 1 diabetes, and primary biliary cirrhosis.
     - false
 rs1800795:
   GG:
